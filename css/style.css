@@ -1,0 +1,294 @@
+```css
+/* ---------- General ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+body{
+
+    background:#eef2f5;
+
+}
+
+
+
+/* ---------- Main Container ---------- */
+
+
+.container{
+
+    width:95%;
+    max-width:1100px;
+    margin:25px auto;
+
+}
+
+
+
+/* ---------- Header ---------- */
+
+
+header{
+
+    background:#006a4e;
+    color:white;
+    text-align:center;
+    padding:25px 15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+
+}
+
+
+header h1{
+
+    font-size:32px;
+    font-weight:700;
+
+}
+
+
+header p{
+
+    margin-top:8px;
+    font-size:16px;
+
+}
+
+
+
+/* ---------- Search Card ---------- */
+
+
+.card{
+
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+
+
+.search-box input{
+
+    width:100%;
+    padding:16px 18px;
+    font-size:17px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    transition:.3s;
+
+}
+
+
+
+.search-box input:focus{
+
+    border-color:#006a4e;
+    box-shadow:0 0 5px rgba(0,106,78,.3);
+
+}
+
+
+
+/* ---------- Result Area ---------- */
+
+
+.result-card{
+
+    margin-top:20px;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+
+
+/* ---------- Result Table ---------- */
+
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+
+table th{
+
+    background:#006a4e;
+    color:white;
+    padding:12px;
+    text-align:center;
+
+}
+
+
+
+table td{
+
+    padding:10px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+    font-size:15px;
+
+}
+
+
+
+table tr:hover{
+
+    background:#f1f8f5;
+
+}
+
+
+
+/* ---------- Mobile ---------- */
+
+
+@media(max-width:700px){
+
+
+    header h1{
+
+        font-size:24px;
+
+    }
+
+
+    table{
+
+        font-size:13px;
+
+    }
+
+
+    table th,
+    table td{
+
+        padding:8px;
+
+    }
+
+
+}
+```
+/* ---------- Official Header ---------- */
+
+.logo-area{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+
+}
+
+
+.logo-circle{
+
+    width:60px;
+    height:60px;
+
+    background:white;
+    color:#006a4e;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:32px;
+    font-weight:bold;
+
+}
+
+
+.logo-area h1{
+
+    margin:0;
+
+}
+
+
+.logo-area p{
+
+    margin-top:5px;
+
+}
+/* ---------- Search Professional Design ---------- */
+
+
+.search-wrapper{
+
+    display:flex;
+    align-items:center;
+    background:white;
+    border:2px solid #ddd;
+    border-radius:10px;
+    padding:5px 10px;
+
+}
+
+
+
+.search-wrapper:focus-within{
+
+    border-color:#006a4e;
+
+}
+
+
+
+.search-icon{
+
+    font-size:22px;
+    margin-right:10px;
+
+}
+
+
+
+.search-wrapper input{
+
+    flex:1;
+    border:none;
+    outline:none;
+    padding:12px;
+    font-size:16px;
+
+}
+
+
+
+#clear-btn{
+
+    border:none;
+    background:#006a4e;
+    color:white;
+
+    width:35px;
+    height:35px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
